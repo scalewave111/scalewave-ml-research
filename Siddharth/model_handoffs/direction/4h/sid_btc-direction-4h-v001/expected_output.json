@@ -1,0 +1,7 @@
+{
+  "symbol": "BTCUSDT",
+  "forecast_time_utc": "2024-10-01T00:00:00Z",
+  "horizon": "4h",
+  "model_version": "sid_btc-direction-4h-v001",
+  "p_up": 0.5921516938903214
+}
