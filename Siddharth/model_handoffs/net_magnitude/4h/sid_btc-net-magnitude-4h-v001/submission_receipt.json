@@ -1,0 +1,20 @@
+{
+  "model_version": "sid_btc-direction-4h-v001",
+  "experiment": "BTC_4H",
+  "handoff_commit": "3ac399373955f2b47cca6d83e608255c5d8d4499",
+  "run_id": "8e20bd0256d44868915c8bef131268b4",
+  "run_link": "https://scalewave.tailf4ff21.ts.net/#/experiments/7/runs/8e20bd0256d44868915c8bef131268b4",
+  "artifact_uri": "mlflow-artifacts:/7/8e20bd0256d44868915c8bef131268b4/artifacts",
+  "verified_artifact_sha256": {
+    "handoff/evaluation.json": "ea9cb7d1f41ad03c74e9b79d96ed21103e724427dd687885c1258dee30ec32ae",
+    "handoff/example_input.json": "1af2f72f3b331d2e7284179647924932feb5a3f65cd71ffb26c087468d10cb1c",
+    "handoff/expected_output.json": "c9d970322af2c63560544c4d65db922c4adb9a47309f2ed6d7fe491179fe52e8",
+    "handoff/features.json": "65f1d6ecce96c07b489432ed57e06b795bb2a8605c6fe582ac6b44dddbde6bb3",
+    "handoff/manifest.json": "409343c3e75012acc0ba4a920af90277a7a024dfe9275e4d2d3864169049f61e",
+    "handoff/predict.py": "a68884fed1a25a50dacd46ff3db3ae0d03e0178d911b70913e39ace27318bf04",
+    "handoff/README.md": "c853b58a22e8e2a3d8085047c353246f1bae238e1632ea4878be21cded04ee50",
+    "handoff/requirements.txt": "107642aa4cff9df8409b06cadad7ff9b860c9537747a35babad64cecd1c32da9",
+    "model_files/model.cbm": "bef732659cd134b7d8ca904080f9b13332222bc281a5fa7c3b72c71173536c59",
+    "model_files/calibration.json": "f99811876f3f1ecaab3a4934b64411235e00acd3ca1b34a507601e5354d1fa18"
+  }
+}
