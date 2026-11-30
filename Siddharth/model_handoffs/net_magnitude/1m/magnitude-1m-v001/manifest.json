@@ -1,0 +1,53 @@
+{
+  "model_version": "magnitude-1m-v001",
+  "owner": "Siddharth",
+  "symbol": "BTCUSDT",
+  "target": "magnitude",
+  "horizon": "1m",
+  "python_version": "3.12.5",
+  "training_cutoff_utc": "2024-10-01 00:00:00+00:00",
+  "latest_training_label_end_utc": "2024-09-30 23:59:00+00:00",
+  "training_data_reference": "Handoff 4 ML Research V1 Minute, canonical BTCUSDT arena; see training_identity",
+  "training_identity": {
+    "runner": "c590011a582c999df348f41b1cf4ea448fe1d61d48d55516ae94eda79eb46755",
+    "model_config": "2e1944c30c402fad4a102f0c3518c3297acdf39bd3d398bbee85c2cea318c4a3",
+    "selection": "63b456234c290597672e3026e6490b68ee013de786fc02d53bcba09be284bfd5",
+    "grid": "556541c643379cf5af2ace71403f1502f712164f256d260f6a903cb8edb20e16",
+    "baseline": "91971b29c2f8aada0c488f1e624db86c312d37353b9dd730b1d6a204924e9feb",
+    "round": "R6",
+    "issue": "2024-10-01 00:00:00+00:00",
+    "labels": "ad581113dada7f7a8246d8c5e6a5a58d6d0212bd6617bf2123f4aa9776a1b261",
+    "blocks": [
+      "a33d3d657dc7b55d4290169c58ce61937bddd2e499aa0f30dc0cbc450dd5f9e0",
+      "1be4a96de951629881349583c3a5788abaf90c3a6dd2f956b56ac3981380663e",
+      "f15ee44d428f65140468eaa77c03656510192f066fa36ddd5d21e2034e7b15c1",
+      "4b2e531ff4fdf46ec4e840d04d70d3528fdda448d41d67e3dbc03af9d9dbad0a",
+      "ab7407ae1ec17a7f35b82981806ba0b4d05f6ebf0e0c018964c74a7c794550eb",
+      "669ec19d9de351486b111f2d548295054d0808b88b9088a06e94f20929c4a08e",
+      "494aec69b9573ffe3baca5e22da055144391d379f82666830fa11a4a9e71b1df",
+      "1ec2f2d569792871f575197bc3849423e5b0c7e21f80ff536c8444371021f1d8",
+      "a3a13e680881cfcb2700f32920738e8ebd55e569313d808c5c47c58ff3165d55",
+      "2e949c33bf2d161646dd85afd536422fabd128c3471a0be5f91d8fdf78629784",
+      "af2948c607267284f844db87854d05a01881e483fa7f342a0e086fc3ebe8cdf7"
+    ]
+  },
+  "source_code_commit": null,
+  "target_definition": "abs(10000 * (f066_minute_VWAP[t+2]/f066_minute_VWAP[t+1] - 1))",
+  "output_units": "basis points",
+  "preprocessing": "Inputs are guarded canonical arena values in features.json order, cast to float32. LightGBM handles nulls. Clip negative predictions to zero.",
+  "fallback_magnitude_bps": 2.616948890913279,
+  "feature_contract_sha256": "93948eba0be834134f589b7728d805db1ff2ecb5944784103c7dde576e9de673",
+  "artifacts": [
+    {
+      "file": "h001_magnitude.txt",
+      "sha256": "35f9dc479a32c83095eec317d7df4a4630efb66448029ee94eb99661b0b869d1"
+    }
+  ],
+  "additional_files": [
+    "features.json"
+  ],
+  "limitations": [
+    "Source Git commit unavailable in the training receipts. The original runner, parameters, labels, feature order and arena blocks are identified by SHA-256 in training_identity.",
+    "Later 4A/4B evaluations used the R8 selector. Reported R6 scores here cover the historical quarters."
+  ]
+}
