@@ -1,0 +1,7 @@
+{
+  "symbol": "BTCUSDT",
+  "decision_time": "2024-10-01T00:00:00Z",
+  "horizon": "2h",
+  "model_version": "magnitude-2h-v001",
+  "magnitude_bps": 37.99461293781361
+}

@@ -1,0 +1,5130 @@
+[
+  {
+    "field_id": "F2__VOLATILITY__1h__binance__m031__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m031__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m031__value",
+    "source_type": "double",
+    "schema_key": "F2|VOLATILITY|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__realized_variance_level__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__15m__binance__m031__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m031__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m031__value",
+    "source_type": "double",
+    "schema_key": "F2|VOLATILITY|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__realized_variance_level__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__price__columns__price_excursion_range__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__flow__columns__flow_activity__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__flow__columns__flow_activity__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__15m__cross_venue__m012__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m012__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m012__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__1h__cross_venue__m012__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m012__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m012__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__1h__cross_venue__m011__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m011__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m011__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__15m__cross_venue__m011__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m011__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m011__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_count",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "count",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_count",
+    "source_type": "int64",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__15m__binance__m033__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m033__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m033__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__flow__columns__flow_activity__5m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity__5m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity__5m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__price__columns__price_excursion_range__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_rz__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_rz__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_rz__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_percentile__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_percentile__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_percentile__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__5m__binance__m033__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "5m",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m033__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m033__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|5m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__5m__cross_venue__m012__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "5m",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m012__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m012__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|5m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_rz__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_rz__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_rz__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_percentile__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_percentile__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_percentile__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__5m__cross_venue__m011__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "5m",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m011__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m011__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|5m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_trade_count",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "count",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_trade_count",
+    "source_type": "int64",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__1h__binance__m033__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m033__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m033__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_rz__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_rz__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_rz__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__5m__binance__m031__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "5m",
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m031__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m031__value",
+    "source_type": "double",
+    "schema_key": "F2|VOLATILITY|5m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__realized_variance_level__5m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m"
+    ],
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level__5m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level__5m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_percentile__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_percentile__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_percentile__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__1h__cross_venue__m003__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m003__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m003__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__liq_activity_severity__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__4h__binance__m031__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m031__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m031__value",
+    "source_type": "double",
+    "schema_key": "F2|VOLATILITY|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__realized_variance_level__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__15m__binance__m034__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m034__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m034__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__5m__binance__m034__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "5m",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m034__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m034__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|5m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_rz__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_rz__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_rz__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__price__columns__price_excursion_range__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_percentile__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_percentile__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_percentile__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_rz__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_rz__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_rz__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_percentile__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_percentile__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_percentile__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__flow__columns__flow_activity__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_trade_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_trade_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__4h__cross_venue__m012__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m012__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m012__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_count",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "count",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_count",
+    "source_type": "int64",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__4h__cross_venue__m011__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m011__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m011__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__1h__binance__m034__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m034__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m034__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_trade_quote_usdt_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_trade_quote_usdt_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_trade_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_trade_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_percentile__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_percentile__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_percentile__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_percentile__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_percentile__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_percentile__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_rz__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_rz__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_rz__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_rz__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_rz__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_rz__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_taker_sell_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_taker_sell_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_percentile__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_percentile__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_percentile__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_taker_sell_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_taker_sell_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_taker_sell_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_taker_sell_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_rz__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_rz__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_rz__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__4h__cross_venue__m003__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m003__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m003__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__liq_activity_severity__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_taker_sell_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_taker_sell_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_taker_buy_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_taker_buy_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_taker_buy_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_taker_buy_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__binance_trade_taker_buy_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "binance_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance_trade_taker_buy_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_rz__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_rz__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_rz__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F1__FLOW__bucket__f061__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F1",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "f061__is_valid",
+        "op": "true"
+      },
+      {
+        "column": "source_structurally_valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "f061__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F1|FLOW|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_taker_sell_quote_usdt_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_taker_sell_quote_usdt_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_taker_sell_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_taker_sell_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_percentile__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_percentile__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_percentile__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_taker_buy_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_taker_buy_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_percentile__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_percentile__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_percentile__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_rz__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_rz__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_rz__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__1h__cross_venue__m008__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m008__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m008__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F1__FLOW__bucket__f060__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F1",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "f060__is_valid",
+        "op": "true"
+      },
+      {
+        "column": "source_structurally_valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "f060__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F1|FLOW|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_taker_buy_quote_usdt_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_taker_buy_quote_usdt_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__total_taker_buy_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "aggregate_or_metadata",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "trade_available_venue_count",
+        "op": "positive"
+      },
+      {
+        "column": "trade_partial_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "total_taker_buy_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__price__columns__price_excursion_range__5m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range__5m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range__5m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_taker_sell_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_taker_sell_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F1__VOLATILITY__bucket__f094__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F1",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "f094__is_valid",
+        "op": "true"
+      },
+      {
+        "column": "source_structurally_valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "f094__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F1|VOLATILITY|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__15m__cross_venue__m003__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m003__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m003__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__liq_activity_severity__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_taker_sell_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_taker_sell_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_taker_sell_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_taker_sell_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_taker_sell_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_taker_sell_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_count",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "count",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_count",
+    "source_type": "int64",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_taker_buy_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_taker_buy_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_percentile__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_percentile__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_percentile__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_rz__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_rz__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_rz__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_taker_sell_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_taker_sell_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_taker_sell_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_taker_sell_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_taker_buy_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_taker_buy_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__bybit_trade_taker_buy_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "bybit",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "bybit_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "bybit_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "bybit_trade_taker_buy_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__4h__binance__m033__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m033__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m033__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_taker_buy_base_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_taker_buy_base_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_taker_buy_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_taker_buy_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__okx_trade_taker_buy_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "okx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "okx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "okx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "okx_trade_taker_buy_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_percentile__5m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_percentile__5m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_percentile__5m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__15m__cross_venue__m008__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m008__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m008__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_rz__5m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_rz__5m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_rz__5m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__cross_asset_liq_activity_raw__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_asset_liq_activity_raw__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_asset_liq_activity_raw__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__htx_trade_count",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "htx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "count",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "htx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "htx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "htx_trade_count",
+    "source_type": "int64",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__15m__cross_venue__m006__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "15m",
+    "units": "venue_count",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m006__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m006__value",
+    "source_type": "int64",
+    "schema_key": "F2|LIQUIDATION|15m",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__venue_breadth__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "venue_breadth__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "venue_breadth__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__4h__binance__m034__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV/BASE_ASSET",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m034__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m034__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|VOLATILITY|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_rz__5m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_rz__5m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_rz__5m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__range_expansion__15m__1d__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m",
+      "1d"
+    ],
+    "units": "multiple",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "range_expansion__15m__1d__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "range_expansion__15m__1d__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_percentile__5m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_percentile__5m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_percentile__5m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__cross_asset_liq_activity_raw__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_asset_liq_activity_raw__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_asset_liq_activity_raw__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_percentile__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_percentile__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_percentile__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__flow__columns__flow_activity_rz__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity_rz__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity_rz__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__range_expansion__5m__1d__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "5m",
+      "1d"
+    ],
+    "units": "multiple",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "range_expansion__5m__1d__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "range_expansion__5m__1d__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_percentile__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_percentile__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_percentile__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__price__columns__price_excursion_range_rz__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range_rz__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range_rz__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__flow__columns__flow_activity__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_activity__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_activity__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__12h__cross_venue__m012__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "12h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m012__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m012__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|12h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__FLOW__12h__cross_venue__m011__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "FLOW",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "12h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m011__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m011__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|FLOW|12h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_percentile__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_percentile__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_percentile__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__price__columns__price_excursion_range__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "price",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "price_excursion_range__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "price_excursion_range__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|price|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__volatility__columns__realized_variance_level_rz__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level_rz__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level_rz__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__VOLATILITY__12h__binance__m031__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "VOLATILITY",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "binance",
+    "clock": "1m",
+    "lookback": "12h",
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "binance__m031__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "binance__m031__value",
+    "source_type": "double",
+    "schema_key": "F2|VOLATILITY|12h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__realized_variance_level__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "log_return_squared",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "realized_variance_level__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "realized_variance_level__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__12h__cross_venue__m003__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "12h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m003__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m003__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|12h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__liq_activity_severity__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_rz__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_rz__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_rz__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_percentile__12h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "12h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_percentile__12h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_percentile__12h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__1h__cross_venue__m001__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "1h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m001__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m001__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|1h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__4h__cross_venue__m002__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m002__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m002__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__volatility__columns__range_expansion__1h__1d__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "volatility",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h",
+      "1d"
+    ],
+    "units": "multiple",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "range_expansion__1h__1d__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "range_expansion__1h__1d__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|volatility|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__cross_asset_liq_activity_raw__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "quote_notional",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_asset_liq_activity_raw__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_asset_liq_activity_raw__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__4h__cross_venue__m001__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m001__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m001__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__cross_asset_liq_activity_raw_active_severity_percentile__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_asset_liq_activity_raw_active_severity_percentile__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_asset_liq_activity_raw_active_severity_percentile__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__4h__cross_venue__m008__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "4h",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m008__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m008__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|4h",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__cross_asset_liq_activity_raw_active_severity_rz__1h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_asset_liq_activity_raw_active_severity_rz__1h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_asset_liq_activity_raw_active_severity_rz__1h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__cross_asset_liq_activity_raw_active_severity_percentile__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_asset_liq_activity_raw_active_severity_percentile__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_asset_liq_activity_raw_active_severity_percentile__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_percentile__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_percentile__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_percentile__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__cross_asset_liq_activity_raw_active_severity_rz__4h__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "4h"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_asset_liq_activity_raw_active_severity_rz__4h__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_asset_liq_activity_raw_active_severity_rz__4h__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4Z__liquidation__columns__liq_activity_severity_active_severity_rz__15m__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4Z",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m"
+    ],
+    "units": "dimensionless",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_activity_severity_active_severity_rz__15m__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_activity_severity_active_severity_rz__15m__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4Z|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "F4Z/F5Z provisional values remain research-only; source status fields preserved",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__flow__columns__flow_acceleration__15m__1d__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "flow",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "15m",
+      "1d"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "flow_acceleration__15m__1d__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "flow_acceleration__15m__1d__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|flow|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__liq_fast_slow_lift__1h__1d__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h",
+      "1d"
+    ],
+    "units": "multiple",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_fast_slow_lift__1h__1d__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_fast_slow_lift__1h__1d__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F4__liquidation__columns__liq_acceleration__1h__1d__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F4",
+    "family": "liquidation",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": [
+      "1h",
+      "1d"
+    ],
+    "units": "fraction",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "liq_acceleration__1h__1d__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "liq_acceleration__1h__1d__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F4|liquidation|columns",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__htx_trade_quote_volume",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "htx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "NATIVE_QUOTE",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "htx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "htx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "htx_trade_quote_volume",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "MSV1__market__bucket__htx_trade_quote_volume_usdt_equiv",
+    "source_estate": "MSV1",
+    "layer": "MSV1",
+    "family": "trade",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": "htx",
+    "clock": "1m",
+    "lookback": "bucket",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "htx_trade_available",
+        "op": "true"
+      },
+      {
+        "column": "htx_trade_known_gap",
+        "op": "false"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "htx_trade_quote_volume_usdt_equiv",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "MSV1|market|bucket",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  },
+  {
+    "field_id": "F2__LIQUIDATION__1d__cross_venue__m003__value",
+    "source_estate": "FORGE_PRO_V1",
+    "layer": "F2",
+    "family": "LIQUIDATION",
+    "asset_scope": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ],
+    "venue": null,
+    "clock": "1m",
+    "lookback": "1d",
+    "units": "USDT_EQUIV",
+    "role": "value",
+    "available_after_rule": "Source row availability <= decision_time (MSV1 bucket_end; F1 window_end; other Forge decision_time)",
+    "validity_guards": [
+      {
+        "column": "cross_venue__m003__valid",
+        "op": "true"
+      }
+    ],
+    "missingness": "Keep nulls. No forward fill, interpolation or missing-to-zero. Guarded model view masks invalid/late values.",
+    "historical_coverage": "catalog/X_COVERAGE.parquet and source validity columns",
+    "source_version": "Pinned file hashes in catalog/X_FILES.json; definitions under references/",
+    "source_field": "cross_venue__m003__value",
+    "source_type": "decimal128(38, 18)",
+    "schema_key": "F2|LIQUIDATION|1d",
+    "default_model_eligible": true,
+    "scientific_status": "admitted source value; not proven predictive",
+    "units_resolution": "resolved_from_contract_or_explicit_source_unit"
+  }
+]

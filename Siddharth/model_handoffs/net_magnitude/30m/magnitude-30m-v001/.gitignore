@@ -1,0 +1,4 @@
+__pycache__/
+replay_output.json
+upload_attempt*.json
+h*_magnitude.txt
