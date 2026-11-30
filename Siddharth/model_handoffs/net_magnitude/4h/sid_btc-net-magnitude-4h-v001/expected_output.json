@@ -1,0 +1,7 @@
+{
+  "symbol": "BTCUSDT",
+  "horizon": "4h",
+  "model_version": "sid_btc-net-magnitude-4h-v001",
+  "forecast_time_utc": "2024-10-01T00:00:00Z",
+  "net_magnitude_bps": 46.87740051149022
+}

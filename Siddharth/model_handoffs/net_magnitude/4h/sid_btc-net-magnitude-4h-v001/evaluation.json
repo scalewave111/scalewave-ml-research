@@ -1,0 +1,65 @@
+{
+  "primary_metric": "MAE",
+  "baseline_name": "R1 quarterly training median absolute return",
+  "baseline_score": 46.46003683994436,
+  "model_score": 44.20561564485276,
+  "evaluation_start_utc": "2023-04-01T00:00:00Z",
+  "evaluation_end_utc": "2025-01-01T00:00:00Z (exclusive)",
+  "row_count": 922557,
+  "score_units": "basis points",
+  "same_evaluation_rows": true,
+  "split_and_label_end_policy": "Seven quarterly walk-forward folds with preceding 12 months and label availability strictly before issue.",
+  "tuning_and_selection_exposure": "Historical research period previously examined. Packaged checkpoint is 2024Q4.",
+  "period_stability": [
+    {
+      "issue": "2023-04-01 00:00:00+00:00",
+      "rows": 131040,
+      "loss": 41.1844414529952,
+      "baseline_loss": 41.405712452184176
+    },
+    {
+      "issue": "2023-07-01 00:00:00+00:00",
+      "rows": 132480,
+      "loss": 27.721342176119457,
+      "baseline_loss": 31.58298054218959
+    },
+    {
+      "issue": "2023-10-01 00:00:00+00:00",
+      "rows": 132480,
+      "loss": 38.09374890098722,
+      "baseline_loss": 40.249339487469456
+    },
+    {
+      "issue": "2024-01-01 00:00:00+00:00",
+      "rows": 130798,
+      "loss": 53.93064430981,
+      "baseline_loss": 57.06064623286895
+    },
+    {
+      "issue": "2024-04-01 00:00:00+00:00",
+      "rows": 131040,
+      "loss": 47.03323032130684,
+      "baseline_loss": 48.70912467911754
+    },
+    {
+      "issue": "2024-07-01 00:00:00+00:00",
+      "rows": 132480,
+      "loss": 52.51920927872735,
+      "baseline_loss": 56.54751429017304
+    },
+    {
+      "issue": "2024-10-01 00:00:00+00:00",
+      "rows": 132239,
+      "loss": 49.08694044562095,
+      "baseline_loss": 49.77506705740838
+    }
+  ],
+  "replay_tolerance": {
+    "absolute": 1e-09,
+    "relative": 1e-10
+  },
+  "known_limitations": [
+    "Source Git commit unavailable in the training receipts. The original runner, parameters, labels, feature order and arena blocks are identified by SHA-256 in training_identity.",
+    "Later 4A/4B evaluations used the R8 selector. Reported R6 scores here cover the historical quarters."
+  ]
+}

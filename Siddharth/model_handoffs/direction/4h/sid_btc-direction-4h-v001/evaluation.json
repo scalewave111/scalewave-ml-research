@@ -1,0 +1,65 @@
+{
+  "primary_metric": "log_loss",
+  "baseline_name": "R1 trailing training fraction of rising endpoint returns",
+  "baseline_score": 0.6926881811358161,
+  "model_score": 0.695976756578925,
+  "evaluation_start_utc": "2023-04-01T00:00:00Z",
+  "evaluation_end_utc": "2025-01-01T00:00:00Z (exclusive)",
+  "row_count": 922557,
+  "score_units": "dimensionless",
+  "same_evaluation_rows": true,
+  "split_and_label_end_policy": "Seven quarterly walk-forward folds with preceding 12 months and label availability strictly before issue.",
+  "tuning_and_selection_exposure": "Historical research period previously examined. Packaged checkpoint is 2024Q4.",
+  "period_stability": [
+    {
+      "issue": "2023-04-01 00:00:00+00:00",
+      "rows": 131040,
+      "loss": 0.6901950639459306,
+      "baseline_loss": 0.6930780289749683
+    },
+    {
+      "issue": "2023-07-01 00:00:00+00:00",
+      "rows": 132480,
+      "loss": 0.6878813102127779,
+      "baseline_loss": 0.6931763664127771
+    },
+    {
+      "issue": "2023-10-01 00:00:00+00:00",
+      "rows": 132480,
+      "loss": 0.6963826821220419,
+      "baseline_loss": 0.6935199436403201
+    },
+    {
+      "issue": "2024-01-01 00:00:00+00:00",
+      "rows": 130798,
+      "loss": 0.6894231802184322,
+      "baseline_loss": 0.6917020315273726
+    },
+    {
+      "issue": "2024-04-01 00:00:00+00:00",
+      "rows": 131040,
+      "loss": 0.6993806218414397,
+      "baseline_loss": 0.6933405422723122
+    },
+    {
+      "issue": "2024-07-01 00:00:00+00:00",
+      "rows": 132480,
+      "loss": 0.6910099790086283,
+      "baseline_loss": 0.6926538008922465
+    },
+    {
+      "issue": "2024-10-01 00:00:00+00:00",
+      "rows": 132239,
+      "loss": 0.717494550804345,
+      "baseline_loss": 0.6913429149503174
+    }
+  ],
+  "replay_tolerance": {
+    "absolute": 1e-09,
+    "relative": 1e-10
+  },
+  "known_limitations": [
+    "Source Git commit unavailable in the training receipts. The original runner, parameters, labels, feature order and arena blocks are identified by SHA-256 in training_identity.",
+    "Later 4A/4B evaluations used the R8 selector. Reported R6 scores here cover the historical quarters."
+  ]
+}
